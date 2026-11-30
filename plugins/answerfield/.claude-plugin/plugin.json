@@ -1,0 +1,13 @@
+{
+  "name": "answerfield",
+  "description": "Aufgaben in answerfield schreiben, übertragen und prüfen: Inhalt, Kodierung, Sprachstufen, Barrierefreiheit, Testhefte",
+  "version": "0.1.1",
+  "author": {
+    "name": "indibit GmbH",
+    "email": "kontakt@indibit.eu"
+  },
+  "homepage": "https://answerfield.github.io",
+  "repository": "https://github.com/answerfield/af-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["answerfield", "assessment", "items"]
+}

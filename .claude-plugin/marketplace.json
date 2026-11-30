@@ -1,0 +1,15 @@
+{
+  "name": "answerfield",
+  "description": "Skills für die Aufgabensprache answerfield",
+  "owner": {
+    "name": "indibit GmbH",
+    "email": "kontakt@indibit.eu"
+  },
+  "plugins": [
+    {
+      "name": "answerfield",
+      "source": "./plugins/answerfield",
+      "description": "Aufgaben in answerfield schreiben, übertragen und prüfen"
+    }
+  ]
+}
